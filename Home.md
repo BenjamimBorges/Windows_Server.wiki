@@ -16,10 +16,10 @@ Esse é um projeto da matéria Redes II ou Laboratório de Redes, como foi citad
 
 > :warning: atenção a partir daqui
 
-* Computador ou notebook com pelo menos 4GB de RAM
+* **Computador ou notebook com pelo menos 4GB de RAM**
 
-* Windows Server
+* **Windows Server**
 
 > Windows Server é o mesmo Windows que conhecemos mas tem um porém ele é um pouco diferente pois é voltado para servidores, diferente do servidor com Linux que eu tenho aqui [Ubuntu Server](https://github.com/BenjamimBorges/Ubuntu-Server-com-Apache/wiki). o windowns possui opções para interface gráfica no qual iremos utilizar. Para saber mais sobre clique [aqui](https://canaltech.com.br/windows/o-que-e-windows-server/)
 
-* 
+* ** **
