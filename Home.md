@@ -22,4 +22,7 @@ Esse é um projeto da matéria Redes II ou Laboratório de Redes, como foi citad
 
 > Windows Server é o mesmo Windows que conhecemos mas tem um porém ele é um pouco diferente pois é voltado para servidores, diferente do servidor com Linux que eu tenho aqui [Ubuntu Server](https://github.com/BenjamimBorges/Ubuntu-Server-com-Apache/wiki). o windowns possui opções para interface gráfica no qual iremos utilizar. Para saber mais sobre clique [aqui](https://canaltech.com.br/windows/o-que-e-windows-server/)
 
-* ** **
+* **virtual Studio Box**
+
+> É um software de virtualização, como assim? Ele permite que você instale um sistema operacional dentro de outro, massa demais né? Estamos falando de algo que nos permite ter dentro do Windows 10 por exemplo, o Windows 7, Ubuntu e por aí vai. Nosso objetivo não é prolongar, então se você não sabe como instalar e manusear segue um tutorial fantástico de como baixar e usar.
+:warning: 
