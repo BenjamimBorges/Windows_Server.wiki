@@ -24,10 +24,8 @@ Esse é um projeto da matéria Redes II ou Laboratório de Redes, como foi citad
 
 * **virtual Studio Box**
 
-> A virtualização é uma tecnologia que permite a execução de um sistema operacional dentro de outro. Um software de virtualização, como o que estamos falando, possibilita instalar e executar sistemas operacionais diferentes dentro do seu sistema principal. Por exemplo, é possível ter o Windows 7, Ubuntu ou outros sistemas operacionais rodando dentro do Windows 10.
+> A virtualização é uma tecnologia que permite a execução de um sistema operacional dentro de outro. Um software de virtualização, como o que estamos falando, possibilita instalar e executar sistemas operacionais diferentes dentro do seu sistema principal. Por exemplo, é possível ter o Windows 7, Ubuntu ou outros sistemas operacionais rodando dentro do Windows 10. Essa funcionalidade é interessante, pois permite utilizar diferentes sistemas operacionais em um único computador, sem a necessidade de particionar o disco rígido ou reiniciar o computador para alternar entre eles. 
 
-Essa funcionalidade é interessante, pois permite utilizar diferentes sistemas operacionais em um único computador, sem a necessidade de particionar o disco rígido ou reiniciar o computador para alternar entre eles. 
-
-Caso você queira saber mais sobre como baixar e utilizar esse software, recomendamos seguir um tutorial específico que aborda o processo de instalação e utilização de forma detalhada. Dessa forma, você poderá explorar todas as possibilidades e recursos disponíveis.
+> Caso você queira saber mais sobre como baixar e utilizar esse software, recomendamos seguir um tutorial específico que aborda o processo de instalação e utilização de forma detalhada. Dessa forma, você poderá explorar todas as possibilidades e recursos disponíveis.
 
 :warning: [como eu posso criar uma maquina virtual?](https://tecnoblog.net/responde/como-criar-uma-maquina-virtual-virtualbox/)
